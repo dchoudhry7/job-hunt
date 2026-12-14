@@ -55,7 +55,7 @@ Needs [Claude Code](https://claude.com/claude-code), Python 3.10+, and Chrome or
 No pip installs.
 
 ```bash
-git clone https://github.com/<you>/job-hunt && cd job-hunt
+git clone https://github.com/dchoudhry7/job-hunt && cd job-hunt
 # Windows
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1
 # macOS / Linux
