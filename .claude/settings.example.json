@@ -1,0 +1,11 @@
+{
+  "_comment": "Optional. Copy to .claude/settings.local.json so the daily /job-hunt run doesn't stop to ask permission for its own commands.",
+  "permissions": {
+    "allow": [
+      "Bash(python -m jobhunt:*)",
+      "Bash(python3 -m jobhunt:*)",
+      "WebSearch",
+      "WebFetch"
+    ]
+  }
+}

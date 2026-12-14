@@ -1,0 +1,50 @@
+{
+  "_comment": "Copy to me/profile.json (gitignored) or run /job-hunt setup to generate it from your resume.",
+  "name": "Your Name",
+  "email": "you@example.com",
+  "phone": "+91-00000-00000",
+  "location": "Bengaluru, India",
+  "links": {"github": "github.com/you", "linkedin": "linkedin.com/in/you"},
+
+  "experience_years": 0.5,
+  "max_years_required": 2,
+  "employment_types": ["full-time", "internship"],
+
+  "tracks": {
+    "ai":        {"label": "AI/ML & GenAI", "title_keywords": ["ai engineer", "ml engineer", "machine learning", "genai", "generative ai", "llm", "nlp", "applied scientist", "ai/ml", "ai developer", "data scientist", "deep learning", "computer vision", "prompt engineer", "ai research"]},
+    "fullstack": {"label": "Frontend / Full-stack", "title_keywords": ["frontend", "front end", "front-end", "full stack", "fullstack", "full-stack", "react", "next.js", "nextjs", "web developer", "web engineer", "ui engineer", "javascript developer", "typescript"]},
+    "sde":       {"label": "Software Engineer", "title_keywords": ["software engineer", "software developer", "sde", "backend", "back end", "back-end", "python developer", "member of technical staff", "graduate engineer", "associate engineer", "engineer i", "engineer 1", "developer", "product engineer", "forward deployed"]},
+    "intern":    {"label": "Internship", "title_keywords": ["intern", "internship", "trainee", "apprentice"]}
+  },
+
+  "skills": {
+    "core": ["python", "javascript", "typescript", "react", "next.js", "node.js", "langchain", "rag", "llm", "generative ai", "prompt engineering", "tailwind"],
+    "secondary": ["sql", "fastapi", "docker", "aws", "git", "c++", "java"]
+  },
+
+  "exclude_title_keywords": ["senior", "sr.", "sr", "staff", "principal", "lead", "manager", "director", "head of", "vp", "vice president", "architect", "chief", "sales", "marketing", "account executive", "recruiter", "talent", "finance", "legal", "counsel", "audit", "hr", "designer", "support", "ii", "iii", "level 3", "l3", "l4", "sde 2", "sde-2", "sde ii", "sde 3", "evangelist", "advocate", "content", "reviewer", "auditor", "annotator", "trainer", "tutor", "teacher", "coordinator", "operations", "writer", "growth", "law", "policy", "compliance", "people", "freelance", "power automate", "power apps", "system administrator", "volunteer", "unpaid", "middle", "mid", "mid-level", "experienced", "recruitment", "brand", "graphic", "product design", "business"],
+
+  "locations": {
+    "home_city": "Bengaluru",
+    "india_ok": true,
+    "remote_ok": true,
+    "remote_regions_ok": ["worldwide", "anywhere", "global", "india", "asia", "apac", "remote"]
+  },
+
+  "pay": {
+    "min_lpa": 8,
+    "intern_min_monthly_inr": 25000,
+    "fx_to_inr": {"USD": 88, "EUR": 100, "GBP": 115, "CAD": 63, "AUD": 57, "SGD": 66}
+  },
+
+  "good_payers": ["Google", "Microsoft", "Amazon", "Atlassian", "Databricks", "Stripe", "Razorpay", "CRED", "Meesho", "Groww", "Zeta", "Rubrik", "MongoDB", "Sarvam AI", "Uber", "Flipkart", "PhonePe", "Swiggy", "Zomato", "Postman", "BrowserStack", "Adobe", "Salesforce", "Nvidia", "Qualcomm", "Intuit", "Okta", "Zscaler", "Agoda", "Tekion", "Coinbase", "OpenAI", "Anthropic", "Notion", "Figma", "Airbnb", "GitLab", "Elastic"],
+  "skip_companies": [],
+
+  "search": {
+    "himalayas_queries": ["ai engineer", "machine learning", "llm", "react", "frontend", "full stack", "software engineer", "python", "intern"],
+    "web_queries": ["AI engineer fresher", "GenAI engineer", "LLM engineer", "machine learning engineer entry level", "React developer fresher", "Next.js developer", "full stack developer fresher", "software engineer fresher", "SDE 1", "AI intern", "software engineer intern"]
+  },
+
+  "daily_tailor_limit": 5,
+  "tailor_min_fit": 70
+}

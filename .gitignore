@@ -1,0 +1,16 @@
+# Personal data - never committed
+me/
+data/
+output/
+*.pdf
+*.docx
+
+# Local Claude settings
+.claude/settings.local.json
+.claude/launch.json
+
+# Python
+__pycache__/
+*.pyc
+*.tmp
+.venv/
